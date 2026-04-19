@@ -1,0 +1,7 @@
+{
+  "name": "Nur Reciter",
+  "description": "An AI-powered Quran reciter and companion that recites with tajweed in Arabic and converses in English.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
